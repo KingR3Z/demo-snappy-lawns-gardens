@@ -30,8 +30,8 @@ export const client = {
   twitter: "",
 
   // Reviews
-  googleRating: "5.0",
-  reviewCount: "0",
+  googleRating: "5",
+  reviewCount: "5",
 
   // Services
   services: [
@@ -79,9 +79,11 @@ export const client = {
 
   // Reviews — placeholder
   reviews: [
-    { name: "Happy Customer", rating: 5, text: "Excellent work, very professional team. Would highly recommend to anyone looking for quality landscaping.", date: "2025" },
-    { name: "Satisfied Client", rating: 5, text: "Transformed our garden completely. Great communication throughout the project.", date: "2025" },
-    { name: "Local Resident", rating: 5, text: "Reliable, punctual and the finished result exceeded our expectations.", date: "2025" },
+    { name: "Helen Durden", rating: 5, text: "Snappy mow our lawn fortnightly and do a monthly garden tidy-up, they always do a great job and are very polite and professional. Thank you!  ", date: "5 years ago" },
+    { name: "Beth", rating: 5, text: "Great job clearing a load of weeds that were giving me a real headache!  Thanks Snappy!Positive…  ", date: "5 years ago" },
+    { name: "Sussex Windscreens", rating: 5, text: "Good to deal will, 100% recommendedPositiveProfessionalism ", date: "3 years ago" },
+    { name: "elizabeth henty", rating: 5, text: "PositiveResponsiveness, Punctuality, Quality, Professionalism, Value…  ", date: "4 years ago" },
+    { name: "Kevin Theobald", rating: 5, text: "PositivePunctuality, Quality, Professionalism, Value ", date: "6 years ago" },
   ] as { name: string; rating: number; text: string; date: string; badge?: string }[],
 
   // SEO
